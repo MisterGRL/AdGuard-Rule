@@ -1,4 +1,4 @@
-# Update time: 2026-11-29 03:39:50
+# Update time: 2026-11-29 14:09:25
 # Repo URL: AdGuard、AdGuardHome广告过滤规则合并/去重
 
 ###################################   合并/去重自以下规则   ####################################
@@ -8455,7 +8455,6 @@
 0.0.0.0 redirecteur.net
 0.0.0.0 us.cqcounter.com
 0.0.0.0 www.likeportal.com			# Facebook trojan
-0.0.0.0 vibrantmedia.com
 0.0.0.0 informereng.com
 0.0.0.0 www.topworld.nl
 0.0.0.0 s.clickiocdn.com
@@ -11770,6 +11769,7 @@
 0.0.0.0 fdbdo.com
 0.0.0.0 harvest.adgardener.com
 0.0.0.0 cdn.atlassbx.com
+0.0.0.0 doxbin.com
 0.0.0.0 yourdailytrailer.yournewtab.com
 0.0.0.0 tips.oewabox.at
 0.0.0.0 haynet.adbureau.net
@@ -14189,7 +14189,6 @@
 0.0.0.0 cnt1.xhamster.com
 0.0.0.0 black-bricks.net
 0.0.0.0 www.ekkekkocapital.com
-0.0.0.0 www.vibrantmedia.com
 0.0.0.0 onedrive-en.com
 0.0.0.0 www.rankyou.com
 0.0.0.0 iad.anm.co.uk
