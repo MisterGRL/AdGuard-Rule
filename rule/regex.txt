@@ -1,4 +1,4 @@
-# Update time: 2026-12-23 02:53:26
+# Update time: 2026-12-23 13:10:11
 # Repo URL: AdGuard、AdGuardHome广告过滤规则合并/去重
 
 ###################################   合并/去重自以下规则   ####################################
@@ -75,10 +75,6 @@
 ||googleadservices.
 ||saxs.sina.
 ||adsame.
-<pre>
-<head>
-<body>
-<!doctype html>
 ||adx.
 ||adx-
 ||adsfs.
@@ -188,7 +184,6 @@ advertisers.js|
 ||xn--wxtr9fwyxk9c.*^
 ||p*-ad-sign.byteimg.com^
 ||at*.doubanio.com^
-||same*.stockstar.com^
 ||gg*.miguvideo.com^
 ||dsp*.youdao.com^
 ||guanggao*.*^
@@ -315,6 +310,7 @@ advertisers.js|
 ||log-*.previewnetworks.com^
 ||mads*z.com^
 ||gtlpa*.com^
+||same*.stockstar.com^
 ||admicro*.vcmedia.vn^
 ||stats-*.p2pnow.ru^
 ||ad-host-backup-*.*.aliyuncs.com^
